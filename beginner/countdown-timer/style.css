@@ -1,0 +1,77 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: #fff;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #1b1b1b;
+    font-family: 'Poppins', sans-serif;
+}
+.container{
+    text-align: center;
+    font-size: 2rem;
+    background: linear-gradient(to right, #ffea00, #ff6600);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.timer{
+    display: flex;
+    font-size: 5rem;
+    text-align: center;
+}
+
+.colon{
+    font-size: 10rem;
+    margin: 0 1rem;
+}
+
+.buttons{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;-webkit-background-clip: border-box;
+    -webkit-text-fill-color: currentColor;
+}
+
+button{
+    margin-top: 4rem;
+    width: 45%;
+    height: 50px;
+    /* color:rgb(34, 112, 148); */
+    font-size: 1.5rem;
+    /* background-color: gray; */
+    cursor: pointer;
+}
+
+.resume{
+    color: yellow;
+    background-color: #1b1b1b;
+    border: 2px solid yellow;
+    display: none;
+}
+
+.pause{
+    display: none;
+    color: yellow;
+    background-color: #1b1b1b;
+    border: 2px solid yellow;
+}
+
+.start{
+    color: green;
+    background-color: #1b1b1b;
+    border: 2px solid green;
+}
+
+.reset{
+    color: red;
+    background-color: #1b1b1b;
+    border: 2px solid red;
+}
+
